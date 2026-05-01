@@ -1,0 +1,56 @@
+{
+  "settings": {
+    "connect_timeout": 10,
+    "statement_timeout_ms": 30000,
+    "max_indexes_to_check": 100,
+    "default_output_dir": "reports",
+    "discover_all_databases": true,
+    "include_databases": [],
+    "exclude_databases": []
+  },
+  "databases": {
+    "cluster_seed": {
+      "host": "172.23.4.20",
+      "port": 9999,
+      "database": "postgres",
+      "schema": "public",
+      "username": "postgres",
+      "password": "Tiger#4321"
+    }
+  },
+  "email": {
+    "enabled": true,
+    "SMTP_HOST": "172.16.5.30",
+    "SMTP_PORT": "25",
+    "SMTP_MAIL_FROM": "bi.report@pbftl.com",
+    "SMTP_FROM_NAME": "Airflow",
+    "SMTP_EHLO_IDENTITY": "airflow.pbftl",
+    "SMTP_STARTTLS": "False",
+    "SMTP_SSL": "False",
+    "to": [
+      "shariar.imtiaz@pbftl.com"
+    ]
+  },
+  "logical_validations": [
+    {
+      "id": "sample_orphan_check",
+      "enabled": false,
+      "title": "Sample orphan check",
+      "severity": "high",
+      "mode": "count_zero",
+      "description": "Replace this SQL with a production logical integrity rule for your application.",
+      "sql": "select 0 as issue_count",
+      "remediation": "Fix the violating rows and enforce the business rule permanently."
+    },
+    {
+      "id": "sample_duplicate_check",
+      "enabled": false,
+      "title": "Sample duplicate row check",
+      "severity": "high",
+      "mode": "row_empty",
+      "description": "Use this pattern to return rows that should not exist in production.",
+      "sql": "select 'replace_me' as issue where false",
+      "remediation": "Deduplicate the affected records and add a key or constraint if appropriate."
+    }
+  ]
+}
