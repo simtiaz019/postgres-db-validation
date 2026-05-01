@@ -15,20 +15,20 @@
       "database": "postgres",
       "schema": "public",
       "username": "postgres",
-      "password": "Tiger#4321"
+      "password": "password"
     }
   },
   "email": {
     "enabled": true,
     "SMTP_HOST": "172.16.5.30",
     "SMTP_PORT": "25",
-    "SMTP_MAIL_FROM": "bi.report@pbftl.com",
+    "SMTP_MAIL_FROM": "dba@xxxx.com",
     "SMTP_FROM_NAME": "Airflow",
-    "SMTP_EHLO_IDENTITY": "airflow.pbftl",
+    "SMTP_EHLO_IDENTITY": "airflow.xxx",
     "SMTP_STARTTLS": "False",
     "SMTP_SSL": "False",
     "to": [
-      "shariar.imtiaz@pbftl.com"
+      "xyz@xxxx.com"
     ]
   },
   "logical_validations": [
